@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-22T07:24:01.125Z",
+  "data": {
+    "astro": {
+      "issuePerLabel": {
+        "pkg: astro": 10,
+        "- P3: minor bug": 4,
+        "triage: needs triage": 3,
+        "pkg: vue": 1,
+        "pkg: language-tools": 2,
+        "triage: fix pending": 4,
+        "pkg: ts-plugin": 1,
+        "triage: not actionable": 1,
+        "- P2: has workaround": 5,
+        "pkg: cloudflare": 2,
+        "triage: fix rejected": 1,
+        "- P2: nice to have": 1,
+        "triage: unable to fix": 3,
+        "- P4: important": 1,
+        "triage: skipped": 1
+      },
+      "issueCount": 13,
+      "pullRequestPerLabel": {
+        "pkg: astro": 71,
+        "feat: markdown": 3,
+        "pkg: integration": 31,
+        "🚨 action": 4,
+        "docs pr": 8,
+        "pkg: react": 5,
+        "pkg: create-astro": 2,
+        "semver: minor": 8,
+        "pkg: example": 2
+      },
+      "pullRequestCount": 115
+    },
+    "docs": {
+      "issuePerLabel": {
+        "bug": 1,
+        "improve or update documentation": 4,
+        "should this be documented?": 1,
+        "help wanted": 1
+      },
+      "issueCount": 5,
+      "pullRequestPerLabel": {
+        "i18n": 40,
+        "improve or update documentation": 8,
+        "3rd-party guide": 5,
+        "recipe": 1,
+        "add new content": 3,
+        "code snippet update": 1,
+        "merge-on-release": 1
+      },
+      "pullRequestCount": 64
+    },
+    "prettier-plugin-astro": {
+      "issuePerLabel": {},
+      "issueCount": 5,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 4
+    },
+    "astro-repl": {
+      "issuePerLabel": {},
+      "issueCount": 4,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 3
+    },
+    "astro.new": {
+      "issuePerLabel": {},
+      "issueCount": 1,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 3
+    },
+    "roadmap": {
+      "issuePerLabel": {},
+      "issueCount": 3,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 7
+    },
+    "withastro.github.io": {
+      "issuePerLabel": {},
+      "issueCount": 1,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 1
+    },
+    "astro.build": {
+      "issuePerLabel": {},
+      "issueCount": 5,
+      "pullRequestPerLabel": {
+        "ci": 2
+      },
+      "pullRequestCount": 18
+    },
+    "astro-playground": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 1
+    },
+    ".github": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "action": {
+      "issuePerLabel": {
+        "enhancement": 1
+      },
+      "issueCount": 5,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 5
+    },
+    "github-pages": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "cli-kit": {
+      "issuePerLabel": {},
+      "issueCount": 5,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 4
+    },
+    "site-kit": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 1
+    },
+    "blog-tutorial-demo": {
+      "issuePerLabel": {},
+      "issueCount": 1,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "houston-vscode": {
+      "issuePerLabel": {
+        "bug": 2
+      },
+      "issueCount": 5,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 1
+    },
+    "houston-discord": {
+      "issuePerLabel": {
+        "feature": 2,
+        "RFC": 5,
+        "improvement": 1
+      },
+      "issueCount": 9,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 3
+    },
+    "starlight": {
+      "issuePerLabel": {
+        "🐛 bug": 5,
+        "upstream": 4,
+        "🌟 core": 7,
+        "has-workaround": 1,
+        "layout": 4,
+        "🤩 a11y": 2
+      },
+      "issueCount": 15,
+      "pullRequestPerLabel": {
+        "🌟 core": 13,
+        "i18n": 1,
+        "📚 docs": 9,
+        "🌟 minor": 4,
+        "🌟 markdoc": 3,
+        "🌟 docsearch": 1,
+        "🚨 action": 1
+      },
+      "pullRequestCount": 16
+    },
+    "automation": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 2
+    },
+    "view-transitions-demo": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 2
+    },
+    "wormhole": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "contribute.docs.astro.build": {
+      "issuePerLabel": {},
+      "issueCount": 2,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "studio-templates": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {
+        "ci": 1
+      },
+      "pullRequestCount": 1
+    },
+    "astro-issues": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "action-studio": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "astro-ecosystem-ci": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "skew-protection-test": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "support-docs": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "server-islands": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "server-islands-api": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "starlight-gh-pages-test": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "storefront": {
+      "issuePerLabel": {},
+      "issueCount": 3,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 1
+    },
+    "preview.astro.new": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "docs-mcp": {
+      "issuePerLabel": {},
+      "issueCount": 7,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 5
+    },
+    "marlo": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 4
+    },
+    "astro-netlify-skew-protection": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "nightly-bot": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "isastroenvironmentready": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "flue": {
+      "issuePerLabel": {},
+      "issueCount": 3,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "compiler-rs": {
+      "issuePerLabel": {
+        "triage: needs triage": 2,
+        "needs triage": 12,
+        "- P2: has workaround": 4,
+        "triage: fix verified": 4,
+        "triage: skipped": 1,
+        "triage: unable to fix": 4,
+        "- P3: minor bug": 1,
+        "triage: fix pending": 3
+      },
+      "issueCount": 15,
+      "pullRequestPerLabel": {
+        "fix verified": 4
+      },
+      "pullRequestCount": 22
+    },
+    "skills": {
+      "issuePerLabel": {},
+      "issueCount": 1,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 1
+    },
+    "astro-maintainer-skills": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "workers-builds-log-action": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "recall": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    },
+    "triagebot-action": {
+      "issuePerLabel": {},
+      "issueCount": 1,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 2
+    },
+    "astro-test": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {
+        "astro-review": 1
+      },
+      "pullRequestCount": 1
+    },
+    "factory": {
+      "issuePerLabel": {
+        "triage: fix verified": 1,
+        "triage: unable to fix": 1
+      },
+      "issueCount": 2,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 1
+    },
+    "community-support": {
+      "issuePerLabel": {},
+      "issueCount": 0,
+      "pullRequestPerLabel": {},
+      "pullRequestCount": 0
+    }
+  }
+}
